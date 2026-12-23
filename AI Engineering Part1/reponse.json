@@ -1,0 +1,14 @@
+ModelResponse(
+id='chatcmpl-Essw5JLdjm9L4jsVCZG6Esn1imWGD', 
+created=1796749593, 
+model='gpt-5-nano-2025-08-07', 
+object='chat.completion', 
+system_fingerprint=None, 
+    choices=[
+            Choices(finish_reason='stop', index=0, message=Message(
+            content="Surfers Paradise is a beachfront suburb on the Gold Coast in southeast Queensland, Australia. It sits along the Pacific Ocean, about 70–80 km (roughly 45–50 miles) south of Brisbane. Coordinates are around 28.0°S, 153.4°E. It's famous for Surfers Paradise Beach and a high-rise skyline.", 
+            role='assistant', tool_calls=None, function_call=None, provider_specific_fields=None, annotations=[], refusal=None), provider_specific_fields={})], 
+            usage=Usage(completion_tokens=850, prompt_tokens=12, total_tokens=862, 
+            completion_tokens_details=CompletionTokensDetailsWrapper(accepted_prediction_tokens=0, audio_tokens=0, reasoning_tokens=768, rejected_prediction_tokens=0, text_tokens=None, image_tokens=None, video_tokens=None), 
+            prompt_tokens_details=PromptTokensDetailsWrapper(audio_tokens=0, cached_tokens=0, image_tokens=None, text_tokens=None, video_tokens=None, initial_prompt_tokens=None)), 
+            service_tier='default')
